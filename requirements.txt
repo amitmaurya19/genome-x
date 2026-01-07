@@ -1,0 +1,11 @@
+django
+biopython
+pandas
+numpy
+xgboost
+scikit-learn
+joblib
+matplotlib
+seaborn
+plotly
+gunicorn
