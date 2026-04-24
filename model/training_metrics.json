@@ -1,0 +1,63 @@
+{
+  "training_source": "synthetic",
+  "selected_model": "gradient_boosting",
+  "metrics": {
+    "mae": 0.019045553077985285,
+    "rmse": 0.02283829789144844,
+    "r2": 0.9558473286585966,
+    "pearson": 0.9780764475900808,
+    "selected_model": "gradient_boosting",
+    "test_size": 0.3,
+    "train_size": 0.7
+  },
+  "benchmark": [
+    {
+      "model": "gradient_boosting",
+      "cv_mae_mean": 0.019776116176222734,
+      "cv_mae_std": 0.0009383402254598457,
+      "cv_r2_mean": 0.9499348797387646,
+      "cv_r2_std": 0.005602754048997559
+    },
+    {
+      "model": "xgboost",
+      "cv_mae_mean": 0.020401267045494283,
+      "cv_mae_std": 0.0006681319523015896,
+      "cv_r2_mean": 0.9435298966723125,
+      "cv_r2_std": 0.0043671168555323575
+    },
+    {
+      "model": "random_forest",
+      "cv_mae_mean": 0.02602836067030917,
+      "cv_mae_std": 0.0012565598960282021,
+      "cv_r2_mean": 0.8970623344798758,
+      "cv_r2_std": 0.0125577917728024
+    }
+  ],
+  "split_comparison": [
+    {
+      "train_ratio": 80,
+      "test_ratio": 20,
+      "selected_model": "gradient_boosting",
+      "mae": 0.01904018000640476,
+      "rmse": 0.02291719065481278,
+      "r2": 0.955210277107709,
+      "pearson": 0.9777024032006374,
+      "best_cv_mae": 0.019385389848155576,
+      "best_cv_r2": 0.9530777262243777
+    },
+    {
+      "train_ratio": 70,
+      "test_ratio": 30,
+      "selected_model": "gradient_boosting",
+      "mae": 0.019045553077985285,
+      "rmse": 0.02283829789144844,
+      "r2": 0.9558473286585966,
+      "pearson": 0.9780764475900808,
+      "best_cv_mae": 0.019776116176222734,
+      "best_cv_r2": 0.9499348797387646
+    }
+  ],
+  "sequence_length": 20,
+  "random_state": 42,
+  "sample_count": 5000
+}
